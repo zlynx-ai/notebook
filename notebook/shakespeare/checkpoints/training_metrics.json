@@ -1,0 +1,83 @@
+{
+  "model": "CharLM",
+  "start_date": "2026-04-07 15:17:18.155580",
+  "end_date": "2026-04-07 15:17:18.155588",
+  "optimizer": "adamw",
+  "per_device_batch_size": 32,
+  "gradient_accumulation_steps": 1,
+  "learning_rate": 0.0003,
+  "lr_scheduler": "cosine",
+  "warmup_steps": 0,
+  "warmup_ratio": 0.0,
+  "max_steps": -1,
+  "num_epochs": 3,
+  "dtype": "bfloat16",
+  "grad_dtype": "bfloat16",
+  "remat": false,
+  "sharding": false,
+  "steps": {
+    "100": {
+      "loss": 2.9877750873565674,
+      "learning_rate": 0.000291629956336692,
+      "epoch": 0,
+      "grad_norm": 0.6145333051681519,
+      "steps_per_sec": 1.462860535722155
+    },
+    "200": {
+      "loss": 2.9109809398651123,
+      "learning_rate": 0.00026745389914140105,
+      "epoch": 0,
+      "grad_norm": 0.6762555241584778,
+      "steps_per_sec": 1.5537732253784942
+    },
+    "300": {
+      "loss": 2.8406412601470947,
+      "learning_rate": 0.00023016988416202366,
+      "epoch": 0,
+      "grad_norm": 0.612454354763031,
+      "steps_per_sec": 1.5889486350634354
+    },
+    "400": {
+      "loss": 2.8015573024749756,
+      "learning_rate": 0.00018393885693512857,
+      "epoch": 1,
+      "grad_norm": 0.75040203332901,
+      "steps_per_sec": 1.5757296139973676
+    },
+    "500": {
+      "loss": 2.72267484664917,
+      "learning_rate": 0.00013392021355684847,
+      "epoch": 1,
+      "grad_norm": 0.6775237321853638,
+      "steps_per_sec": 1.5874151941660355
+    },
+    "600": {
+      "loss": 2.710090398788452,
+      "learning_rate": 8.569609781261533e-05,
+      "epoch": 1,
+      "grad_norm": 0.7028875946998596,
+      "steps_per_sec": 1.5909199510972847
+    },
+    "700": {
+      "loss": 2.705104351043701,
+      "learning_rate": 4.464835728867911e-05,
+      "epoch": 2,
+      "grad_norm": 0.6472306847572327,
+      "steps_per_sec": 1.592324957744186
+    },
+    "800": {
+      "loss": 2.6435065269470215,
+      "learning_rate": 1.5357936717919074e-05,
+      "epoch": 2,
+      "grad_norm": 0.7525057792663574,
+      "steps_per_sec": 1.5777252001116981
+    },
+    "900": {
+      "loss": 2.6078760623931885,
+      "learning_rate": 1.0936707894870779e-06,
+      "epoch": 2,
+      "grad_norm": 0.6847214698791504,
+      "steps_per_sec": 1.6236637734680461
+    }
+  }
+}

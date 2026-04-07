@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "total_size": 139304
+  },
+  "weight_map": {
+    "conv1.bias": "model-00001-of-00001.safetensors",
+    "conv1.kernel": "model-00001-of-00001.safetensors",
+    "conv2.bias": "model-00001-of-00001.safetensors",
+    "conv2.kernel": "model-00001-of-00001.safetensors",
+    "fc.bias": "model-00001-of-00001.safetensors",
+    "fc.kernel": "model-00001-of-00001.safetensors"
+  }
+}
